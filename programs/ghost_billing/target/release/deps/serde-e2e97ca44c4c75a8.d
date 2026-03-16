@@ -1,0 +1,14 @@
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/serde-e2e97ca44c4c75a8.d: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/ymerik18/ghost_billing/programs/ghost_billing/target/release/build/serde-32afaebc48604058/out/private.rs
+
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/libserde-e2e97ca44c4c75a8.rlib: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/ymerik18/ghost_billing/programs/ghost_billing/target/release/build/serde-32afaebc48604058/out/private.rs
+
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/libserde-e2e97ca44c4c75a8.rmeta: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/ymerik18/ghost_billing/programs/ghost_billing/target/release/build/serde-32afaebc48604058/out/private.rs
+
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/build/serde-32afaebc48604058/out/private.rs:
+
+# env-dep:OUT_DIR=/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/build/serde-32afaebc48604058/out

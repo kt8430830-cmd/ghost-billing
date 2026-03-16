@@ -1,0 +1,7 @@
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/cfg_aliases-6e0e874386efb59a.d: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cfg_aliases-0.2.1/src/lib.rs
+
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/libcfg_aliases-6e0e874386efb59a.rlib: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cfg_aliases-0.2.1/src/lib.rs
+
+/home/ymerik18/ghost_billing/programs/ghost_billing/target/release/deps/libcfg_aliases-6e0e874386efb59a.rmeta: /home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cfg_aliases-0.2.1/src/lib.rs
+
+/home/ymerik18/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cfg_aliases-0.2.1/src/lib.rs:
